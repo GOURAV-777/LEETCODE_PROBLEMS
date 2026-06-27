@@ -11,5 +11,6 @@ class Solution:
                 left+=1
             elif sum>target:
                 right-=1
+        return []
             
         
