@@ -8,8 +8,8 @@ class Solution:
             if sum ==target:
                 return [left+1,right+1]
             if sum<target:
-                left+=1
+                left=left+1
             if sum>target:
-                right-=1
+                right=right-1
             
         
