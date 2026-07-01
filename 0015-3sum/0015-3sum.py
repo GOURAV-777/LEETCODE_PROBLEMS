@@ -10,6 +10,8 @@ class Solution:
             right=n-1
             if i>0 and nums[i]==nums[i-1]:
                 continue
+            if nums[i] > 0:
+                break
             while(left<right):
                 if nums[left]+nums[right]==sum:
                     res.append([nums[i],nums[left],nums[right]])
