@@ -8,8 +8,8 @@
 Array, Bit Manipulation, Prefix Sum
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 255 ms
+- **Memory:** 50.4 MB
 
 ---
 
