@@ -3,7 +3,7 @@
 Track your progress on the Striver's SDE Sheet top interview problems.
 
 ## Progress
-- **Completed:** 3 / 76 (3.9%)
+- **Completed:** 4 / 76 (5.3%)
 
 ---
 
@@ -12,7 +12,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 ### 📂 Arrays & Matrix
 - [x] [Set Matrix Zeroes](./Python/Medium/Set Matrix Zeroes/)
 - [x] [Pascal's Triangle](./Python/Easy/Pascals Triangle/)
-- [ ] Next Permutation
+- [x] [Next Permutation](./Python/Medium/31. Next Permutation/)
 - [ ] Maximum Subarray
 - [ ] Sort Colors
 - [ ] Best Time to Buy and Sell Stock
