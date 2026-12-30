@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 4 / 100 (4.0%)
+- **Completed:** 5 / 100 (5.0%)
 
 ---
 
@@ -15,7 +15,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Container With Most Water](./Python/Medium/11. Container With Most Water/)
 - [ ] Move Zeroes
 - [ ] Sort Colors
-- [ ] Product of Array Except Self
+- [x] [Product of Array Except Self](./Python/Medium/238. Product of Array Except Self/)
 - [x] [Next Permutation](./Python/Medium/31. Next Permutation/)
 - [ ] Trapping Rain Water
 - [ ] Find the Duplicate Number
